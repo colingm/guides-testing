@@ -206,8 +206,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:12.389Z",
-        "sessions": 12,
-        "lastActiveAt": "2026-12-11T13:37:27.544Z"
+        "sessions": 13,
+        "lastActiveAt": "2026-12-12T13:37:01.992Z"
       }
     },
     {
@@ -289,8 +289,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:16.286Z",
-        "sessions": 6,
-        "lastActiveAt": "2026-12-06T13:41:09.826Z"
+        "sessions": 7,
+        "lastActiveAt": "2026-12-12T13:35:37.872Z"
       }
     },
     {
@@ -330,8 +330,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:18.190Z",
-        "sessions": 9,
-        "lastActiveAt": "2026-12-11T13:39:23.402Z"
+        "sessions": 10,
+        "lastActiveAt": "2026-12-12T13:37:23.536Z"
       }
     },
     {
@@ -539,8 +539,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:28.027Z",
-        "sessions": 7,
-        "lastActiveAt": "2026-11-27T13:36:12.110Z"
+        "sessions": 8,
+        "lastActiveAt": "2026-12-12T13:36:10.304Z"
       }
     },
     {
@@ -1002,8 +1002,8 @@
       },
       "stats": {
         "createdAt": "2026-11-28T13:39:53.805Z",
-        "sessions": 6,
-        "lastActiveAt": "2026-12-10T13:35:44.003Z"
+        "sessions": 7,
+        "lastActiveAt": "2026-12-12T13:37:44.762Z"
       }
     },
     {
@@ -1043,8 +1043,8 @@
       },
       "stats": {
         "createdAt": "2026-12-08T13:37:24.163Z",
-        "sessions": 3,
-        "lastActiveAt": "2026-12-11T13:37:09.354Z"
+        "sessions": 4,
+        "lastActiveAt": "2026-12-12T13:36:35.022Z"
       }
     }
   ]
