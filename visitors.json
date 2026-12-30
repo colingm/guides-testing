@@ -413,8 +413,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:22.063Z",
-        "sessions": 16,
-        "lastActiveAt": "2026-12-29T13:39:33.614Z"
+        "sessions": 17,
+        "lastActiveAt": "2026-12-30T13:38:12.037Z"
       }
     },
     {
@@ -497,8 +497,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:26.006Z",
-        "sessions": 22,
-        "lastActiveAt": "2026-12-29T13:35:35.250Z"
+        "sessions": 23,
+        "lastActiveAt": "2026-12-30T13:37:15.655Z"
       }
     },
     {
@@ -539,8 +539,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:28.027Z",
-        "sessions": 18,
-        "lastActiveAt": "2026-12-29T13:38:59.707Z"
+        "sessions": 19,
+        "lastActiveAt": "2026-12-30T13:38:40.011Z"
       }
     },
     {
@@ -835,8 +835,8 @@
       },
       "stats": {
         "createdAt": "2026-11-04T16:27:41.977Z",
-        "sessions": 13,
-        "lastActiveAt": "2026-12-24T13:38:07.121Z"
+        "sessions": 14,
+        "lastActiveAt": "2026-12-30T13:37:42.173Z"
       }
     },
     {
@@ -919,8 +919,8 @@
       },
       "stats": {
         "createdAt": "2026-11-09T13:39:46.875Z",
-        "sessions": 12,
-        "lastActiveAt": "2026-12-21T13:37:50.328Z"
+        "sessions": 13,
+        "lastActiveAt": "2026-12-30T13:35:04.757Z"
       }
     },
     {
@@ -1002,8 +1002,8 @@
       },
       "stats": {
         "createdAt": "2026-11-28T13:39:53.805Z",
-        "sessions": 13,
-        "lastActiveAt": "2026-12-25T13:36:25.021Z"
+        "sessions": 14,
+        "lastActiveAt": "2026-12-30T13:35:57.662Z"
       }
     },
     {
@@ -1043,8 +1043,50 @@
       },
       "stats": {
         "createdAt": "2026-12-08T13:37:24.163Z",
-        "sessions": 7,
-        "lastActiveAt": "2026-12-24T13:37:34.942Z"
+        "sessions": 8,
+        "lastActiveAt": "2026-12-30T13:35:42.578Z"
+      }
+    },
+    {
+      "profile": {
+        "step1": {
+          "email": "kathryne.hilll@example.com",
+          "password": "nifty-popularity-818",
+          "firstName": "Kathryne",
+          "lastName": "Hilll",
+          "username": "khilll"
+        },
+        "step2": {
+          "jobTitle": "Business Analyst",
+          "role": "Operations",
+          "yearsExperience": 9,
+          "location": "New Melanieview, Congo"
+        },
+        "step3": {
+          "companyName": "Lynch, Hahn-Wiza and Hickle",
+          "companySize": "51–200",
+          "industry": "Healthcare",
+          "planTier": "Pro"
+        },
+        "step4": {
+          "primaryUseCase": "Task tracking",
+          "teamSize": 47,
+          "topGoals": [
+            "Replace another tool",
+            "Onboard the team"
+          ]
+        }
+      },
+      "identity": {
+        "visitorId": "Z2hL0VF267v6pg_7B8art",
+        "workspaceId": "DcUUE4p56heISwuef_LvG",
+        "visitorCreatedAt": "2026-12-30T13:38:41.668Z",
+        "workspaceCreatedAt": "2026-12-30T13:38:41.669Z"
+      },
+      "stats": {
+        "createdAt": "2026-12-30T13:38:41.744Z",
+        "sessions": 1,
+        "lastActiveAt": "2026-12-30T13:40:21.597Z"
       }
     }
   ]
